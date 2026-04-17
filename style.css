@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #050505;
+    color: bisque;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #000;
+    box-shadow: 0 0 15px #00f7ff;
+}
+
+nav a {
+    color: red;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px;
+}
+
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #00f7ff;
+}
+
+/* TYPING TEXT */
+#typing {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: #0a0a0a;
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 0 10px #00f7ff;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00f7ff;
+}
+
+/* VIDEO GRID */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.video-card {
+    background: #0a0a0a;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #00f7ff;
+}
+
+.video-card:hover {
+    transform: scale(1.05);
+}
+
+/* VIDEO */
+video {
+    width: 100%;
+}
+
+/* VIEW COUNTER */
+.views {
+    padding: 10px;
+    color: #00f7ff;
+}
